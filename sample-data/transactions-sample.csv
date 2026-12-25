@@ -1,0 +1,4 @@
+date,branch,type,category,amount_egp
+2026-12-01,SAMPLE Branch A,Sales,Dine-in,12500
+2026-12-01,SAMPLE Branch A,Expense,Utilities,1800
+2026-12-02,SAMPLE Branch B,Sales,Delivery,9400
